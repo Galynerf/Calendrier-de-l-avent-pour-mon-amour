@@ -1,0 +1,61 @@
+/* Corps de la page */
+body {
+    background-color: #fdf6e3;
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Conteneur principal */
+.container {
+    text-align: center;
+    background-color: #fff5f0;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Titre et paragraphe */
+h1 {
+    color: #d35400;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #7f8c8d;
+}
+
+/* Calendrier : grille de boutons */
+.calendar {
+    display: grid;
+    grid-template-columns: repeat(6, 60px);
+    grid-gap: 15px;
+    justify-content: center;
+}
+
+/* Chaque jour */
+.day {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e74c3c;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+    border-radius: 10px;
+    height: 60px;
+    transition: 0.3s;
+}
+
+.day:hover {
+    background-color: #c0392b;
+    transform: scale(1.1);
+}
+
